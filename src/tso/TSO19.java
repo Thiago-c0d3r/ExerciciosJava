@@ -1,0 +1,37 @@
+package tso;
+
+import java.util.Scanner;
+
+public class TSO19 {
+    public static void main(String[] args) {
+        // **************************************************
+        System.out.println("**************************************************");
+        System.out.println("ALUNO: Thiago de Sousa Oliveira - RA: 0025316");
+        System.out.println("CLASSE: TSO19 - Verificar se um número é primo (FOR)");
+        System.out.println("**************************************************");
+        // **************************************************
+
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Digite um número inteiro positivo: ");
+        int numero = scanner.nextInt();
+
+        if (numero <= 1) {
+            System.out.println("O número " + numero + " não é primo.");
+        } else {
+            int divisores = 0;
+            for (int i = 1; i <= numero; i++) {
+                if (numero % i == 0) {
+                    divisores++;
+                }
+            }
+
+            if (divisores == 2) {
+                System.out.println("O número " + numero + " é primo.");
+            } else {
+                System.out.println("O número " + numero + " não é primo.");
+            }
+        }
+        
+        // Abaixo o restante do código
+    }
+}
